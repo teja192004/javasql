@@ -7,7 +7,7 @@ public class TestMySQL {
             Connection con = DriverManager.getConnection(
                 "jdbc:mysql://localhost:3306/testdb",
                 "root",
-                "Teja@192004"
+                "yourpassword"
             );
 
             System.out.println("Database Connected Successfully");
